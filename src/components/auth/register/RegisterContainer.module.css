@@ -1,0 +1,12 @@
+.registerContainer{
+    display: flex;
+    article{
+        flex-basis: 50%;
+        height: 85vh;
+        /* border: solid; */
+        img{
+            width: 100%;
+            height: 100%;
+        }
+    }
+}

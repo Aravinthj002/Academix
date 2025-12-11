@@ -1,0 +1,103 @@
+/* ShowTrainer.module.css */
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem; /* Increased padding */
+  min-height: 90vh;
+  background: linear-gradient(
+    to bottom right,
+    #e0f2f7,
+    #bbdefb
+  ); 
+  font-family: "Arial", sans-serif; /* Modern font */
+}
+
+.backButton {
+  background-color: #2196f3; /* Brighter blue */
+  color: white;
+  padding: 0.8rem 1.8rem; /* Slightly larger button */
+  border: none;
+  border-radius: 8px; /* More rounded corners */
+  cursor: pointer;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); /* More pronounced shadow */
+  transition: background-color 0.3s ease, transform 0.2s ease; /* Add transform */
+}
+
+.backButton:hover {
+  background-color: #1976d2; /* Darker blue on hover */
+  transform: translateY(-2px); /* Lift up slightly on hover */
+}
+
+.trainerDetails {
+  background-color: white;
+  padding: 2.5rem; /* Increased padding */
+  border-radius: 12px; /* More rounded corners */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15); /* Softer, larger shadow */
+  max-width: 700px;
+  width: 95%; /* Take more width on smaller screens */
+  overflow: hidden; /* Prevents content from overflowing rounded corners */
+}
+
+.trainerDetails h1 {
+  color: #1a237e; /* Darker, more elegant heading color */
+  margin-bottom: 1.5rem;
+  text-align: center;
+  font-weight: 600; /* Slightly bolder heading */
+}
+
+.trainerDetails p {
+  color: #424242; /* Darker text color */
+  margin-bottom: 1rem;
+  line-height: 1.7; /* Increased line height */
+  letter-spacing: 0.5px; /* Subtle letter spacing */
+}
+
+.trainerDetails p strong {
+  font-weight: 600; /* Slightly bolder label */
+  color: #1a237e; /* Same as heading color for consistency */
+  margin-right: 0.8rem;
+}
+
+/* Add a subtle underline to the labels */
+.trainerDetails p strong {
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 2px;
+}
+
+/* Responsive adjustments */
+@media (min-width: 768px) {
+  .container {
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 4rem;
+  }
+
+  .trainerDetails {
+    width: 60%;
+    margin-left: 3rem;
+  }
+}
+
+@media (max-width: 500px) {
+  .trainerDetails {
+    padding: 2rem;
+  }
+
+  .trainerDetails h1 {
+    font-size: 1.9rem;
+  }
+
+  .trainerDetails p {
+    font-size: 1.05rem;
+  }
+
+  .backButton {
+    font-size: 0.95rem; /* Slightly smaller button text */
+    padding: 0.7rem 1.6rem; /* Adjust padding */
+  }
+}

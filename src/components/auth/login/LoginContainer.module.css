@@ -1,0 +1,15 @@
+.loginContainer {
+  display: flex;
+  article {
+    flex-basis: 100%;
+    height: 100%;
+    /* border: solid; */
+  }
+}
+
+.loginContainer article:first-child {
+  background-color: red;
+  background-image: url('https://img.freepik.com/free-vector/mobile-login-concept-illustration_114360-83.jpg?ga=GA1.1.406984893.1740417679&semt=ais_hybrid');
+  height: 100%;
+  width: 100%;
+}

@@ -1,0 +1,17 @@
+.NavContainer{
+    display: flex;
+    align-items: center;
+    height: 70px;
+    font-size: 20px;
+    article{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    article:first-child{
+        flex-basis: 20%;
+    }
+    article:last-child{
+        flex-basis: 80%;
+    }
+}

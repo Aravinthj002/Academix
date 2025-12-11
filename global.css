@@ -1,0 +1,14 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+.main_Container>article:first-child{
+  height: 10vh;
+  border-bottom: 1px solid gray;
+}
+.main_Container>article:last-child{
+  height: 90vh;
+}
